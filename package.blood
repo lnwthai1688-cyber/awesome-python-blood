@@ -1,0 +1,5 @@
+Package {
+    name: "awesome_python_blood"
+    version: "0.1.0"
+    entry: "awesome_python_blood.main"
+}
